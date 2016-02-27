@@ -3,7 +3,7 @@ Here are some jQuery workarounds for controlling the player pending development 
 Action | Coding
 ------ | ------
 Start or stop the player | $(".playback-button").trigger("click") 
-Determine if player is playing | 2 == $(".playback-button")[0].getElementsByTagName("path").length
+Determine if player is playing | 2 == $(".playback-button")[0].getElementsByTagName("path").length<br>_Returns true if player is playing_
 Fetch elapsed time | $(".time-elapsed").text()
 Fetch remaining time | $(".time-remaining").text()
 

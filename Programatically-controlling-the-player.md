@@ -6,3 +6,5 @@ Start or stop the player | $(".playback-button").trigger("click")
 Determine if player is playing | 2 == $(".playback-button")[0].getElementsByTagName("path").length
 Fetch elapsed time | $(".time-elapsed").text()
 Fetch remaining time | $(".time-remaining").text()
+
+by David Tootill

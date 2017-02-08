@@ -4,14 +4,14 @@ This is CSS for monokai theme which is bundled with the player. You can use it a
 
 ```css
 .asciinema-theme-monokai .asciinema-terminal {
-  color: #f8f8f2;                 // default text color
-  background-color: #272822;      // terminal background color
+  color: #f8f8f2;                    /* default text color */
+  background-color: #272822;         /* terminal background color */
   border-color: #272822;
 }
-.asciinema-theme-monokai .fg-bg { // inverse for default text color
+.asciinema-theme-monokai .fg-bg {    /* inverse for default text color */
   color: #272822;
 }
-.asciinema-theme-monokai .bg-fg { // inverse for terminal background color
+.asciinema-theme-monokai .bg-fg {    /* inverse for terminal background color */
   background-color: #f8f8f2;
 }
 .asciinema-theme-monokai .fg-0 {

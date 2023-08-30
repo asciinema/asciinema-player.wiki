@@ -122,7 +122,7 @@ This is CSS for monokai theme which is bundled with the player. You can use it a
 }
 ```
 
-Let's say you want to use [dracula](https://draculatheme.com/) theme.
+Say you want to use [dracula](https://draculatheme.com/) theme.
 
 Take the above CSS, replace all occurrences of `.asciinema-theme-monokai` with `.asciinema-theme-dracula`, set `color` and `background-color` values appropriately and save it as `asciinema-theme-dracula.css`.
 

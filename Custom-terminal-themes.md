@@ -1,3 +1,5 @@
+__NOTE: below applies to asciinema player 2.x only.__
+
 You can very easily use custom terminal themes with asciinema player by including extra `.css` file in your page.
 
 This is CSS for monokai theme which is bundled with the player. You can use it as a template for your custom theme:

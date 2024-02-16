@@ -1,3 +1,1 @@
-Welcome to the asciinema-player wiki!
-
-* [Custom terminal themes](Custom-terminal-themes)
+Moved to https://docs.asciinema.org/manual/player/
